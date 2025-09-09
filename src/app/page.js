@@ -63,7 +63,7 @@ const Home = () => {
                         Dezyn Edge – Where Creativity Meets Excellence!
                     </BannerMainHeading>
                     <BannerDescription>
-                        Let’s shape your brand’s visual identity & make it unforgettable!
+                        {"Let’s shape your brand’s visual identity & make it unforgettable!"}
                         {/* Transform your ideas into reality to get impactful and unforgettable branding solutions. */}
                     </BannerDescription>
                     <BannerContactUsButtonContainer>
@@ -224,7 +224,7 @@ const Home = () => {
                             What Our Client Say ..?
                         </HomeTestimonialSubHeading>
                         <HomeTestimonialContent>
-                            Hear real stories from our clients and how we've made a difference in their journey.
+                        {"Hear real stories from our clients and how we've made a difference in their journey."}
                         </HomeTestimonialContent>
                     </HomeTestimonialContentContainer>
                     <HomeTestimonial />
